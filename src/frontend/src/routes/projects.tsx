@@ -1,0 +1,9 @@
+import Projects from "@/pages/Projects";
+import { createRoute } from "@tanstack/react-router";
+import { Route as rootRoute } from "./__root";
+
+export const Route = createRoute({
+  getParentRoute: () => rootRoute,
+  path: "/projects",
+  component: Projects,
+});
