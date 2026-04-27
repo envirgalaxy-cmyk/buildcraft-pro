@@ -138,20 +138,30 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-primary-foreground/10 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs font-body text-primary-foreground/40">
-            Â© {year} BuildCraft Pro. All rights reserved.
-          </p>
-          <p className="text-xs font-body text-primary-foreground/30">
-            Built with love using{" "}
-            <a
-              href={caffeineUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-primary-foreground/60 transition-subtle underline underline-offset-2"
-            >
-              caffeine.ai
-            </a>
+        <div className="mt-12 pt-8 border-t border-primary-foreground/10 flex items-center justify-center">
+          <p className="text-xs font-body text-primary-foreground/40 text-center leading-relaxed">
+            © {year} BuildCraft Pro. All rights reserved.
+            <span className="block sm:inline sm:ml-1">
+              Designed &amp; Developed by{" "}
+              <a
+                href="https://sage-meringue-21784f.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-foreground/60 hover:text-primary-foreground transition-subtle underline-offset-2 hover:underline"
+              >
+                Jay Patel
+              </a>{" "}
+              (
+              <a
+                href="https://envirgalaxy.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-foreground/60 hover:text-primary-foreground transition-subtle underline-offset-2 hover:underline"
+              >
+                EnvirGalaxy Consultancy
+              </a>
+              )
+            </span>
           </p>
         </div>
       </div>
